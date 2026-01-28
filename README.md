@@ -18,7 +18,7 @@ Version: 1.0.0
 
 | Language | Documentation |
 |----------|---------------|
-| 🇺🇸 English | [README.en.md](./docs/README.en.md) |
+| 🇺🇸 English | [README.en.md](./README.en.md) |
 | 🇨🇳 中文 | [README.zh.md](./docs/README.zh.md) |
 
 ## What is Guard?
